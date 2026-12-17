@@ -1,4 +1,4 @@
-# Hi, I'm Erwan 👋
+# Hi, I'm Erwan
 
 GIS Specialist working in humanitarian and medical operations, with more than 10 years in the field across the Sahel, East and Central Africa and South Asia.
 
